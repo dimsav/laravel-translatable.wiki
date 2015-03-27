@@ -20,7 +20,6 @@ class Country extends Eloquent {
 
 class CountryTranslation extends Eloquent {
 
-    public $timestamps = false;
     protected $fillable = ['name'];
 
 }
