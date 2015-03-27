@@ -50,3 +50,11 @@ class CountryTranslation extends Eloquent {
 ### Always fillable option
 
 The [always_fillable](https://github.com/dimsav/laravel-translatable/blob/a1fa9a0b55a4ef76d8726b76c45bb0184317006a/src/config/translatable.php#L62-L74) setting has been removed for good practice and security reasons. Now that fillable fields in translation models are setup like in any other Laravel model.
+
+Remove this line from the config file:
+
+```php
+[
+ 'always_fillable' => false,`
+]
+```
