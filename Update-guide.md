@@ -9,7 +9,6 @@ In versions prior to 6, to define a translation as fillable you had to define th
 #### Before 
 
 ```php
-// models/Country.php
 class Country extends Eloquent {
 
     use \Dimsav\Translatable\Translatable;
@@ -19,7 +18,6 @@ class Country extends Eloquent {
 
 }
 
-// models/CountryTranslation.php
 class CountryTranslation extends Eloquent {
 
     public $timestamps = false;
@@ -32,7 +30,6 @@ class CountryTranslation extends Eloquent {
 
 
 ```php
-// models/Country.php
 class Country extends Eloquent {
 
     use \Dimsav\Translatable\Translatable;
@@ -42,10 +39,8 @@ class Country extends Eloquent {
 
 }
 
-// models/CountryTranslation.php
 class CountryTranslation extends Eloquent {
 
-    public $timestamps = false;
     protected $fillable = ['name'];
 
 }
