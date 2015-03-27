@@ -54,5 +54,5 @@ The [always_fillable](https://github.com/dimsav/laravel-translatable/blob/a1fa9a
 Remove this line from the config file `translatable.php`:
 
 ```php
-    'always_fillable' => false,`
+'always_fillable' => false,`
 ```
